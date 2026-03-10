@@ -24,8 +24,8 @@ export function MapScreen() {
   // @ts-ignore
   const tg = window.Telegram?.WebApp;
 
-  const GET_LIBRARIES_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-libraries';
-  const GET_AUTONOMOUS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-autonomous-points';
+  const GET_LIBRARIES_URL = 'https://smartlibrary.duckdns.org/webhook/get-libraries';
+  const GET_AUTONOMOUS_URL = 'https://smartlibrary.duckdns.org/webhook/get-autonomous-points';
 
   const fetchLibraries = async () => {
     try {

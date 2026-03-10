@@ -3,7 +3,7 @@ import { useNavigate } from "react-router";
 import { BookPlus, Megaphone, Bell, LogOut, ChevronLeft, Save, Trash2, LayoutDashboard, Search, X, MapPin, Smartphone, Library, Clock, Phone, Type, Edit3, Plus, ChevronDown } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
 
-const N8N_ADMIN_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/admin-actions';
+const N8N_ADMIN_URL = 'https://smartlibrary.duckdns.org/webhook/admin-actions';
 
 const ADMIN_LANG = {
     books: "Кітап қоры",

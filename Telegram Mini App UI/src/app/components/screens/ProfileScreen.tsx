@@ -3,8 +3,8 @@ import { ChevronRight, BookOpen, Clock, Star, AlertCircle, X, QrCode, Medal, Tro
 import { useLanguage } from "../../context/LanguageContext";
 import { useNavigate } from "react-router";
 
-const N8N_PROFILE_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/user-profile';
-const N8N_REPORT_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/bug-report';
+const N8N_PROFILE_URL = 'https://smartlibrary.duckdns.org/webhook/user-profile';
+const N8N_REPORT_URL = 'https://smartlibrary.duckdns.org/webhook/bug-report';
 
 export function ProfileScreen() {
   const { t } = useLanguage();

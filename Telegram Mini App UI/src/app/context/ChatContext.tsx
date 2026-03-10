@@ -16,7 +16,7 @@ interface ChatContextType {
 
 const ChatContext = createContext<ChatContextType | undefined>(undefined);
 
-const N8N_AI_CHAT_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/ai-librarian';
+const N8N_AI_CHAT_URL = 'https://smartlibrary.duckdns.org/webhook/ai-librarian';
 
 const getTime = () => {
     const now = new Date();

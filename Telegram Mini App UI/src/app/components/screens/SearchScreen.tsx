@@ -6,8 +6,8 @@ import { useNavigate } from "react-router";
 const genres = ["All", "Фантастика", "Ғылым", "Балалар", "Фэнтези", "Поэзия", "Архитектура"];
 const languages = ["All", "Қазақ", "Орыс", "Ағылшын"];
 
-const N8N_SEARCH_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/book-search';
-const N8N_NEW_BOOKS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-new-books';
+const N8N_SEARCH_URL = 'https://smartlibrary.duckdns.org/webhook/book-search';
+const N8N_NEW_BOOKS_URL = 'https://smartlibrary.duckdns.org/webhook/get-new-books';
 
 export function SearchScreen() {
   const { t, language } = useLanguage();

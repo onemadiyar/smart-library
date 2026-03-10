@@ -15,10 +15,10 @@ const genreColors: Record<string, string> = {
     Poetry: "#F43F5E",
 };
 
-const N8N_NEW_BOOKS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-new-books';
-const N8N_EVENTS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-events';
-const N8N_STATS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-stats';
-const N8N_NOTICES_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-notices';
+const N8N_NEW_BOOKS_URL = 'https://smartlibrary.duckdns.org/webhook/get-new-books';
+const N8N_EVENTS_URL = 'https://smartlibrary.duckdns.org/webhook/get-events';
+const N8N_STATS_URL = 'https://smartlibrary.duckdns.org/webhook/get-stats';
+const N8N_NOTICES_URL = 'https://smartlibrary.duckdns.org/webhook/get-notices';
 
 export function HomeScreen() {
     const { t } = useLanguage();

@@ -5,7 +5,7 @@ import {
 import { useLanguage } from "../../context/LanguageContext";
 import { useNavigate } from "react-router";
 
-const N8N_STATS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/get-stats';
+const N8N_STATS_URL = 'https://smartlibrary.duckdns.org/webhook/get-stats';
 
 export function HomeScreen() {
   const { t } = useLanguage();

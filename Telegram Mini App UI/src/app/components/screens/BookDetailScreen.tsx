@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router";
 import { ChevronLeft, Share2, MapPin, MessageSquare, Star, User, Bookmark, X, Clock, Sparkles } from "lucide-react";
 import { useLanguage } from "../../context/LanguageContext";
 
-const N8N_BOOK_DETAILS_URL = 'https://creepier-unreleasing-darrel.ngrok-free.dev/webhook/book-search';
+const N8N_BOOK_DETAILS_URL = 'https://smartlibrary.duckdns.org/webhook/book-search';
 
 export function BookDetailScreen() {
     const { id } = useParams();
