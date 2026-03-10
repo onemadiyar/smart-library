@@ -58,34 +58,14 @@ export function Layout() {
                 <span className="text-sm font-black text-white">AST</span>
               </div>
               <div>
-                <p className="text-white text-[15px] font-bold leading-tight">Сәлем, {tg?.initDataUnsafe?.user?.first_name || "Оқырман"}!</p>
-                <p className="text-[#8B8B9A] text-[10px] font-medium mt-0.5 uppercase tracking-wider">Астана Кітапханалары</p>
+                <p className="text-white text-[15px] font-bold leading-tight">Привет, {tg?.initDataUnsafe?.user?.first_name || "Читатель"}!</p>
+                <p className="text-[#8B8B9A] text-[10px] font-medium mt-0.5 uppercase tracking-wider">Библиотеки Астаны</p>
               </div>
             </div>
 
             <div className="flex items-center gap-3">
               <div className="relative">
-                <button
-                  onClick={() => { tg?.HapticFeedback?.impactOccurred('light'); setShowLangMenu(!showLangMenu); setShowNotifs(false); }}
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-white text-[12px] font-semibold"
-                >
-                  {language}
-                  <ChevronDown size={12} className={`text-[#8B8B9A] transition-transform ${showLangMenu ? "rotate-180" : ""}`} />
-                </button>
-                {showLangMenu && (
-                  <div className="absolute right-0 top-full mt-1.5 w-36 bg-[#1E1E2E] border border-white/10 rounded-xl overflow-hidden shadow-2xl z-50 animate-in fade-in slide-in-from-top-2">
-                    {LANGUAGES.map((lang) => (
-                      <button
-                        key={lang}
-                        onClick={() => { setLanguage(lang); setShowLangMenu(false); }}
-                        className={`block w-full px-4 py-3 text-left text-[13px] font-medium transition-colors ${lang === language ? "text-[#2AABEE] bg-[#2AABEE]/10" : "text-white hover:bg-white/5"
-                          }`}
-                      >
-                        {lang === "KZ" ? "Қазақша" : lang === "RU" ? "Русский" : "English"}
-                      </button>
-                    ))}
-                  </div>
-                )}
+                {/* Language switcher removed */}
               </div>
 
               <div className="relative">

@@ -689,13 +689,13 @@ interface LanguageContextType {
 }
 
 const LanguageContext = createContext<LanguageContextType>({
-  language: "KZ",
+  language: "RU",
   setLanguage: () => { },
-  t: translations.KZ,
+  t: translations.RU,
 });
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [language, setLanguage] = useState<Language>("KZ");
+  const [language, setLanguage] = useState<Language>("RU");
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, t: translations[language] }}>

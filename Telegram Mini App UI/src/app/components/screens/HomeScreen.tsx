@@ -14,14 +14,14 @@ export function HomeScreen() {
   const [news] = useState<any[]>([
     {
       id: 1,
-      title: "Жаңа коворкинг орталығы ашылды!",
-      text: "Орталық кітапханада заманауи жабдықтармен жабдықталған жаңа коворкинг орталығы өз есігін ашты. Келіп жұмыс жасаңыз!",
+      title: "Открылся новый коворкинг-центр!",
+      text: "В центральной библиотеке открылся новый коворкинг-центр, оснащенный современным оборудованием. Приходите работать!",
       image: "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?w=500"
     },
     {
       id: 2,
-      title: "Наурыз мерекесіне орай жұмыс кестесі",
-      text: "Құрметті оқырмандар, 21-23 наурыз аралығында кітапхана мерекелік кестемен жұмыс жасайды. Толығырақ біліңіз.",
+      title: "График работы на Наурыз",
+      text: "Уважаемые читатели, с 21 по 23 марта библиотека будет работать по праздничному графику. Узнайте подробности.",
       image: "https://images.unsplash.com/photo-1555529771-835f59fc5efe?w=500"
     }
   ]);
@@ -29,16 +29,16 @@ export function HomeScreen() {
   const [events] = useState<any[]>([
     {
       id: 1,
-      title: "Кітап жәрмеңкесі 2026",
-      date: "15 Наурыз, 10:00",
-      location: "Орталық кітапхана",
+      title: "Книжная ярмарка 2026",
+      date: "15 Марта, 10:00",
+      location: "Центральная библиотека",
       image: "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500"
     },
     {
       id: 2,
-      title: "Авторлық кеш: Ілияс Есенберлин",
-      date: "18 Наурыз, 15:00",
-      location: "№1 филиал (Күні)",
+      title: "Авторский вечер: Ильяс Есенберлин",
+      date: "18 Марта, 15:00",
+      location: "Филиал №1",
       image: "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=500"
     }
   ]);
@@ -104,9 +104,9 @@ export function HomeScreen() {
       {/* News Section */}
       <div className="px-5 mt-12">
         <div className="flex items-center justify-between mb-6">
-          <h2 className="text-white text-[17px] font-bold uppercase tracking-tight">Жаңалықтар</h2>
+          <h2 className="text-white text-[17px] font-bold uppercase tracking-tight">Новости</h2>
           <button className="flex items-center gap-1.5 text-[#5A5A6E] text-[12px] font-bold hover:text-[#00529B] transition-all">
-            <span>Барлығы</span>
+            <span>Все</span>
             <ChevronRight size={14} />
           </button>
         </div>
@@ -129,9 +129,9 @@ export function HomeScreen() {
       {/* Events Section */}
       <div className="px-5 mt-12">
         <div className="flex items-center justify-between mb-6">
-          <h2 className="text-white text-[17px] font-bold uppercase tracking-tight">Іс-шаралар</h2>
+          <h2 className="text-white text-[17px] font-bold uppercase tracking-tight">Мероприятия</h2>
           <button className="flex items-center gap-1.5 text-[#5A5A6E] text-[12px] font-bold hover:text-[#00529B] transition-all">
-            <span>Барлығы</span>
+            <span>Все</span>
             <ChevronRight size={14} />
           </button>
         </div>
@@ -157,7 +157,7 @@ export function HomeScreen() {
                   className="w-full py-3.5 rounded-2xl bg-white/5 border border-white/10 text-white text-[13px] font-bold flex items-center justify-center gap-2 active:scale-95 transition-all hover:bg-white/10"
                 >
                   <Bell size={14} className="text-[#F59E0B]" />
-                  Еске салу
+                  Напомнить
                 </button>
               </div>
             </div>
